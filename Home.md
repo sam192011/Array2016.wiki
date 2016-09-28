@@ -4,13 +4,18 @@ This post basically concentrates on different areas and methods of implementing 
 The following is a way of printing a 2D array:
 
 System.out.println("Original Matrix :");
+
 for(i=0; i<M;i++)
 {
+
 for(j=0;j<M;j++)
 {
+
 a[i][j]=Integer.parseInt(br.readLine());
+
 System.out.print(a[i][j]);
 }
+
 System.out.println();
 }
 
